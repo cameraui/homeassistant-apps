@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.4
+
+- **Updates no longer stay stuck on "Another update is already in progress".** It could still happen when the app was stopped in the middle of an update, and then stayed through every restart.
+- Dependency updates.
+
 ## 0.2.3
 
 - **camera.ui's own log keeps its older lines.** A full log moves its older part aside instead of cutting it.
