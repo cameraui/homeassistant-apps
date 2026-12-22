@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.5
+
+- **`cameraui diagnose` checks the app when camera.ui doesn't start.** It tests the system and the video hardware and prints a report you can share. Needs camera.ui 2.6.7. See [Run diagnostics](https://docs.cameraui.com/troubleshooting/#run-diagnostics).
+- Dependency updates.
+
 ## 0.2.4
 
 - **Updates no longer stay stuck on "Another update is already in progress".** It could still happen when the app was stopped in the middle of an update, and then stayed through every restart.
